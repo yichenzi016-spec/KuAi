@@ -1,10 +1,10 @@
 {
-  "version": "2.2.0",
-  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.2.0/VideoPromptAssistant-Setup-2.2.0.exe",
-  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.2.0/VideoPromptAssistant-Setup-2.2.0.exe",
-  "notes": "V2.2.0 更新说明\n\n· 新增\n  - 新增本地文件搜索，可搜文件名和内容，支持同音字查找，搜到的文件一键打开\n  - 新增任务栏搜索入口，随时呼出搜索窗口，可拖动、可缩放，位置大小自动记住\n  - 新增按文档类型、磁盘、创建者筛选文件，图片结果直接显示缩略图\n  - 快捷路径助手推荐常用和最近路径，开机自动显示在任务栏\n\n· 优化\n  - 关闭窗口改为最小化到任务栏，退出软件前会先确认，避免误关\n  - 快捷路径助手支持跟随系统深浅主题，也可手动切换\n  - 新版本在国内网络下自动直连下载，更新更快\n  - 新安装默认目录不再使用中文路径，减少安装提示\n\n· 修复\n  - 修复语音生成新音频后旧音频仍在播放的问题\n  - 修复部分情况下搜索窗口遮挡、焦点错位和结果重复的问题",
+  "version": "2.3.0",
+  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.3.0/VideoPromptAssistant-Setup-2.3.0.exe",
+  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.3.0/VideoPromptAssistant-Setup-2.3.0.exe",
+  "notes": "V2.3.0 更新说明\r\n\r\n· 新增\r\n  - 新增剪贴板助手，复制过的文字和图片可以随时查看，常用的内容能固定保存\r\n  - 剪贴板助手支持图片预览、打开原文件、定位文件位置，还能一键存入提示词管理\r\n  - 剪贴板助手和文件搜索都支持自定义全局快捷键，默认 Alt+X 和 Alt+S\r\n  - 新增启动时静默检查更新，只有发现新版本才会提示\r\n\r\n· 优化\r\n  - 剪贴板助手、文件搜索和路径助手的窗口样式与按钮布局统一\r\n  - 剪贴板和搜索窗口的位置、大小会自动记住，下次打开保持原样\r\n  - 路径助手设置分组更清晰，常用路径可以收藏，移除前会确认\r\n  - 关闭主窗口后继续在托盘运行，点击任务栏图标可以最小化或恢复\r\n  - 剪贴板助手默认忽略密码管理器等敏感内容\r\n\r\n· 修复\r\n  - 修复删除固定内容没有确认、取消置顶无效的问题\r\n  - 修复剪贴板窗口圆角异常、部分内容被遮挡的问题\r\n  - 修复文件名含空格或特殊符号时无法在文件夹中定位的问题\r\n  - 修复点击任务栏其他图标时搜索窗口闪烁的问题\r\n  - 修复启动后任务栏快捷搜索框抢走主窗口焦点的问题",
   "mandatory": false,
-  "sha256": "633965DA72A61F1448656D49DFD5698E44B9651AB584B8BF31F163868021BDFA",
-  "size": 71758228,
+  "sha256": "99B66680E4131B043E0FA6BDFCBD81892A72BFDCDFBA620AE4CB50137EB743A9",
+  "size": 72630350,
   "min_supported": "1.0.1"
 }
