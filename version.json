@@ -1,10 +1,10 @@
 {
-  "version": "2.3.1",
-  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.3.1/VideoPromptAssistant-Setup-2.3.1.exe",
-  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.3.1/VideoPromptAssistant-Setup-2.3.1.exe",
-  "notes": "V2.3.1 更新说明\n\n· 修复更新时软件尚未退出导致无法覆盖安装的问题。\n· 更新前保存数据，软件退出后才开始安装；保存失败或有未完成操作时会提示并停止。\n\n提示：从旧版首次升级时，如提示无法关闭程序，请先从右下角托盘退出 KuAi，再运行安装包。",
+  "version": "2.3.2",
+  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.3.2/VideoPromptAssistant-Setup-2.3.2.exe",
+  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.3.2/VideoPromptAssistant-Setup-2.3.2.exe",
+  "notes": "V2.3.2 更新说明\n\n· 新增\n  - 剪贴板助手新增「关闭记录」按钮：停止监听新复制内容，已有历史记录保留，需要时可一键重新开启\n\n· 优化\n  - 剪贴板窗口按钮改为紧凑样式，窄窗口下搜索输入框保持可用宽度",
   "mandatory": false,
-  "sha256": "258E5164FB14E4EC7FCFA080038461F8C19ECED517CFC4A356C6E7E1A68CC94C",
-  "size": 72640077,
+  "sha256": "5A8402235896945B830EFED906F34C1298C8C2E7B6CE48D34FC76B8423C8D3A8",
+  "size": 72643070,
   "min_supported": "1.0.1"
 }
