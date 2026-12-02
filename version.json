@@ -1,10 +1,10 @@
 {
-  "version": "2.1.0",
-  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.1.0/VideoPromptAssistant-Setup-2.1.0.exe",
-  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.1.0/VideoPromptAssistant-Setup-2.1.0.exe",
-  "notes": "V2.1.0 更新说明\r\n\r\n· 新增\r\n  - 新增「效率工具」面板，一键立项、旧稿归档等常用工具集中入口\r\n  - 新增快捷路径助手，自动显示当前文件夹位置，常用和最近路径一键跳转\r\n  - 新增系统托盘，可最小化到托盘，开机自动启动可在菜单里随时关闭\r\n\r\n· 优化\r\n  - 立项模板与提示词卡片分开管理，删模板不会误删提示词\r\n  - 提示词管理标题栏显示当前路径，卡片区域更大\r\n  - 侧栏菜单加入主题切换，折叠时只显示图标\r\n  - 启动时的界面样式报错已清理，常用路径可排序、可去重\r\n",
+  "version": "2.2.0",
+  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.2.0/VideoPromptAssistant-Setup-2.2.0.exe",
+  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.2.0/VideoPromptAssistant-Setup-2.2.0.exe",
+  "notes": "V2.2.0 更新说明\n\n· 新增\n  - 新增本地文件搜索，可搜文件名和内容，支持同音字查找，搜到的文件一键打开\n  - 新增任务栏搜索入口，随时呼出搜索窗口，可拖动、可缩放，位置大小自动记住\n  - 新增按文档类型、磁盘、创建者筛选文件，图片结果直接显示缩略图\n  - 快捷路径助手推荐常用和最近路径，开机自动显示在任务栏\n\n· 优化\n  - 关闭窗口改为最小化到任务栏，退出软件前会先确认，避免误关\n  - 快捷路径助手支持跟随系统深浅主题，也可手动切换\n  - 新版本在国内网络下自动直连下载，更新更快\n  - 新安装默认目录不再使用中文路径，减少安装提示\n\n· 修复\n  - 修复语音生成新音频后旧音频仍在播放的问题\n  - 修复部分情况下搜索窗口遮挡、焦点错位和结果重复的问题",
   "mandatory": false,
-  "sha256": "C992B978B5A7165BFCBF2542DE26002B1200492F9179832371783D5F84D5D36B",
-  "size": 70293600,
+  "sha256": "633965DA72A61F1448656D49DFD5698E44B9651AB584B8BF31F163868021BDFA",
+  "size": 71758228,
   "min_supported": "1.0.1"
 }
