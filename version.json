@@ -1,10 +1,10 @@
 {
-  "version": "2.3.4",
-  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.3.4/VideoPromptAssistant-Setup-2.3.4.exe",
-  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.3.4/VideoPromptAssistant-Setup-2.3.4.exe",
-  "notes": "V2.3.4 更新说明\n\n· 修复\n  - 修复安装或覆盖升级时提示文件被占用、导致安装失败的问题\n  - 修复软件还在后台运行时升级，部分文件没有成功替换的问题\n\n· 优化\n  - 安装前自动关闭正在运行的旧版本，避免安装中途被占用打断",
+  "version": "2.3.5",
+  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.3.5/VideoPromptAssistant-Setup-2.3.5.exe",
+  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.3.5/VideoPromptAssistant-Setup-2.3.5.exe",
+  "notes": "V2.3.5 更新说明\n\n· 新增\n  - 剪贴板助手标题栏新增主题切换按钮：跟随系统 / 浅色 / 深色，与设置保持同步\n  - 快捷路径助手支持自定义全局快捷键，默认 Alt+E\n  - 效率工具卡片补齐快捷键提示（Alt+E / Alt+S / Alt+X）\n  - 数据管理新增「恢复默认位置」按钮，一键把存储位置改回默认\n\n· 修复\n  - 修改数据存储位置改为系统原生选择文件夹窗口，选中后直接保存\n  - 快捷路径助手窗口改为现代标准标题栏，支持最小化、最大化、关闭\n  - 移除左下角菜单中与「数据」重复的「路径」项\n  - 剪贴板普通历史保留数量下限调整为 1 条，可在 1–1000 之间设置",
   "mandatory": false,
-  "sha256": "7BA47D972348F32F57D79AF0652B2BAA068AD0E1B3A46216F2FA70E783EE7633",
-  "size": 72643592,
+  "sha256": "5AF3046CA18E19A5DD93DB05D74A70294F3548443EFC4E8EB9132C053495CC2A",
+  "size": 72632690,
   "min_supported": "1.0.1"
 }
