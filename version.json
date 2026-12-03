@@ -1,10 +1,10 @@
 {
-  "version": "2.3.3",
-  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.3.3/VideoPromptAssistant-Setup-2.3.3.exe",
-  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.3.3/VideoPromptAssistant-Setup-2.3.3.exe",
-  "notes": "V2.3.3 更新说明\n\n· 修复\n  - 修复任务栏搜索框位置反复跳动、显示不稳定的问题\n  - 修复搜索框从窄条展开后，左侧图标位置错乱的问题\n  - 修复同时打开多个程序窗口时，搜索框偶尔卡住不响应的问题\n\n· 优化\n  - 关闭软件时自动清理临时的剪贴板记录，固定的内容会一直保留",
+  "version": "2.3.4",
+  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.3.4/VideoPromptAssistant-Setup-2.3.4.exe",
+  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.3.4/VideoPromptAssistant-Setup-2.3.4.exe",
+  "notes": "V2.3.4 更新说明\n\n· 修复\n  - 修复安装或覆盖升级时提示文件被占用、导致安装失败的问题\n  - 修复软件还在后台运行时升级，部分文件没有成功替换的问题\n\n· 优化\n  - 安装前自动关闭正在运行的旧版本，避免安装中途被占用打断",
   "mandatory": false,
-  "sha256": "BFC718EAD1DEF07FCB9458858DF432DF3879408CB43FE10C536D051E84DB45B9",
-  "size": 72629382,
+  "sha256": "7BA47D972348F32F57D79AF0652B2BAA068AD0E1B3A46216F2FA70E783EE7633",
+  "size": 72643592,
   "min_supported": "1.0.1"
 }
