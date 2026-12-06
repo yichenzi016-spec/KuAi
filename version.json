@@ -1,10 +1,10 @@
 {
-  "version": "2.3.5",
-  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.3.5/VideoPromptAssistant-Setup-2.3.5.exe",
-  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.3.5/VideoPromptAssistant-Setup-2.3.5.exe",
-  "notes": "V2.3.5 更新说明\n\n· 新增\n  - 剪贴板助手标题栏新增主题切换按钮：跟随系统 / 浅色 / 深色，与设置保持同步\n  - 快捷路径助手支持自定义全局快捷键，默认 Alt+E\n  - 效率工具卡片补齐快捷键提示（Alt+E / Alt+S / Alt+X）\n  - 数据管理新增「恢复默认位置」按钮，一键把存储位置改回默认\n\n· 修复\n  - 修改数据存储位置改为系统原生选择文件夹窗口，选中后直接保存\n  - 快捷路径助手窗口改为现代标准标题栏，支持最小化、最大化、关闭\n  - 移除左下角菜单中与「数据」重复的「路径」项\n  - 剪贴板普通历史保留数量下限调整为 1 条，可在 1–1000 之间设置",
+  "version": "2.4.0",
+  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.4.0/VideoPromptAssistant-Setup-2.4.0.exe",
+  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.4.0/VideoPromptAssistant-Setup-2.4.0.exe",
+  "notes": "V2.4.0 更新说明\r\n\r\n· 新增\r\n  - 快搜新增「文档内容」搜索：PDF、Word、Excel、PPT 和 txt/md/csv 的正文都能被搜到\r\n  - 快搜支持批量操作：全选、反选、复制、剪切、复制到指定文件夹、移入回收站\r\n  - 快搜新增排序与时间筛选，并显示文件大小和命中来源（文件名 / 文档内容 / AI 命中）\r\n  - 快搜新增「加载更多」，单次最多可加载到 2000 条结果\r\n  - 图片索引新增模型切换：Chinese-CLIP 与 SigLIP 2，两套索引互不干扰\r\n  - 剪贴板助手自动识别链接与色值并加标记，复制后提示「已复制」\r\n  - 快捷路径助手支持重命名别名、移出最近记录、不再推荐某个目录\r\n\r\n· 优化\r\n  - 图片索引启用显卡加速，建立索引明显更快\r\n  - 中断的索引任务下次启动自动继续，不必从头再来\r\n  - 大目录建立索引不再卡住界面\r\n\r\n· 修复\r\n  - 修复中文路径下索引进程乱码导致索引中断的问题\r\n  - 修复网络盘被误判为错误的问题\r\n  - 修复部分电脑创建开始菜单快捷方式失败、导致安装报错的问题",
   "mandatory": false,
-  "sha256": "5AF3046CA18E19A5DD93DB05D74A70294F3548443EFC4E8EB9132C053495CC2A",
-  "size": 72632690,
+  "sha256": "2362387B464CF823107CD328EB41C5D6F568A7EAEB4DF2EF1C2DC8971CD58D19",
+  "size": 87515655,
   "min_supported": "1.0.1"
 }
