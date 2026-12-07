@@ -1,10 +1,10 @@
 {
-  "version": "2.4.1",
-  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.4.1/VideoPromptAssistant-Setup-2.4.1.exe",
-  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.4.1/VideoPromptAssistant-Setup-2.4.1.exe",
-  "notes": "V2.4.1 更新说明\r\n\r\n· 优化\r\n  - 安装包体积瘦身优化（移除主包冗余的视觉子进程推理库，升级时自动清理旧版残留，安装包缩小约 11 MB）\r\n  - 其余功能与 2.4.0 一致",
+  "version": "2.4.2",
+  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.4.2/VideoPromptAssistant-Setup-2.4.2.exe",
+  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.4.2/VideoPromptAssistant-Setup-2.4.2.exe",
+  "notes": "V2.4.2 更新说明\n\n· 新增\n  - 新增截图与贴图工具：支持矩形、圆形、箭头、画笔、序号、文字、马赛克标注，所有标注均可拖动、缩放、改色与撤销\n  - 贴图支持一键鼠标穿透、透明度与缩放调节，穿透状态下保留独立拖动与退出入口\n  - 截图支持离线提取文字与联网 AI 翻译，截图复制自动同步剪贴板助手\n  - 快搜新增本地图片后台增量图内识字，可直接搜索证件、发票、截图等图片中的文字\n  - 文档内容索引新增盘符独立管理，可按需选择需要索引的磁盘\n\n· 优化\n  - 全部索引引擎默认仅勾选本地磁盘，避免自动扫描网络盘造成卡顿\n  - 全面优化截图工具栏与贴图控制图标，视觉更统一清晰；右键菜单统一中文化\n  - 修复快搜缩略图与分类计数显示异常、路径助手收藏排序等问题",
   "mandatory": false,
-  "sha256": "41ACE0EB67CE42D07B5059946F86F84366FC35EBD24AFB4A623FCA94F1767284",
-  "size": 76722335,
+  "sha256": "9C1EFD0CD1160BE2F9AD85F56729D35BE7072FB29DA5CD61B2F0C4263E8B2A37",
+  "size": 92040946,
   "min_supported": "1.0.1"
 }
