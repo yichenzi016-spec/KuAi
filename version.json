@@ -1,10 +1,10 @@
 {
-  "version": "2.4.4",
-  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.4.4/VideoPromptAssistant-Setup-2.4.4.exe",
-  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.4.4/VideoPromptAssistant-Setup-2.4.4.exe",
-  "notes": "V2.4.4 更新说明\n\n· 新增\n  - 快搜图片索引检测到未安装 ffmpeg 时，新增「未装 ffmpeg · 一键安装」按钮，点击即可自动下载安装并开启视频抽帧识图\n\n· 优化\n  - 修复安装版图片索引进度走完但已识别数量为 0 的问题，下载完视觉引擎后自动开始本地图片识图\n  - 优化软件自动更新拉起安装器的稳定性，避免被安全软件拦截导致更新无弹窗；如遇异常将自动打开安装包目录方便手动安装",
+  "version": "2.4.5",
+  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.4.5/VideoPromptAssistant-Setup-2.4.5.exe",
+  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.4.5/VideoPromptAssistant-Setup-2.4.5.exe",
+  "notes": "V2.4.5 更新说明\n\n· 新增\n  - 配音页新增引擎安装位置说明与「打开目录」按钮，可直接看到正确的文件夹层级，避免模型包放错位置\n  - 配音变速区在未安装 ffmpeg 时新增「未装 ffmpeg · 一键安装」按钮，点击即可自动安装并启用语速变速\n\n· 优化\n  - 使用配音引擎时自动暂停后台图片识图，避免两者同时占用显卡导致卡顿或识别失败，引擎停止后自动恢复\n  - 修正快捷工具卡片中已上线功能的旧状态标注",
   "mandatory": false,
-  "sha256": "941D0C74C782BE274D2234CBF849D06AA108E6C0445F41868C9328E4D6E9463F",
-  "size": 92073726,
+  "sha256": "C9DD124341F217BBD67AF18B1120E344FA4B702BECED39FE8525C2C4F1C1BFB1",
+  "size": 92101792,
   "min_supported": "1.0.1"
 }
