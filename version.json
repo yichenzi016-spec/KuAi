@@ -1,10 +1,10 @@
 {
-  "version": "2.4.5",
-  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.4.5/VideoPromptAssistant-Setup-2.4.5.exe",
-  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.4.5/VideoPromptAssistant-Setup-2.4.5.exe",
-  "notes": "V2.4.5 更新说明\n\n· 新增\n  - 配音页新增引擎安装位置说明与「打开目录」按钮，可直接看到正确的文件夹层级，避免模型包放错位置\n  - 配音变速区在未安装 ffmpeg 时新增「未装 ffmpeg · 一键安装」按钮，点击即可自动安装并启用语速变速\n\n· 优化\n  - 使用配音引擎时自动暂停后台图片识图，避免两者同时占用显卡导致卡顿或识别失败，引擎停止后自动恢复\n  - 修正快捷工具卡片中已上线功能的旧状态标注",
+  "version": "2.4.6",
+  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.4.6/VideoPromptAssistant-Setup-2.4.6.exe",
+  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.4.6/VideoPromptAssistant-Setup-2.4.6.exe",
+  "notes": "V2.4.6 更新说明\n\n· 新增\n  - 新增「文件转换器」：把文件拖到悬浮球或右键径向菜单即可批量转换，覆盖图片、音视频、PDF、表格、字幕、3D 模型与压缩包\n  - 图片支持 HEIC、RAW、SVG、PSD、AVIF 等少见格式互转\n  - PDF 支持合并、拆分、压缩、加文字水印与提取正文；扫描版自动离线识别\n  - 表格支持 Excel、CSV、JSON 互转；OFD 电子发票可直接查看并提取文字\n  - 视频支持 H.265 转 H.264、WebM 快速转换与影视后期常用预设；支持离线把音视频转成文字\n  - 转换窗口提供毛玻璃主题，可自定义主题色、透明度、水印与完成后自动打开\n\n· 优化\n  - 转换结果可一键保存为提示词，直接进入提示词管理继续使用\n  - 修复高分屏显示器上截图标注位置偏移的问题\n  - 修复拖拽唤起转换菜单时系统鼠标卡顿的问题",
   "mandatory": false,
-  "sha256": "C9DD124341F217BBD67AF18B1120E344FA4B702BECED39FE8525C2C4F1C1BFB1",
-  "size": 92101792,
+  "sha256": "B01EAA785E083B172E02FC42A1A35A994B2BC08A1627F3330B21C90360290588",
+  "size": 93889689,
   "min_supported": "1.0.1"
 }
