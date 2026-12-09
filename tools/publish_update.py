@@ -466,6 +466,129 @@ def gitee_upload_asset(token: str, release_id: int, file_path: Path, log) -> str
     raise GiteePublishError(f"上传安装包失败 (HTTP {st2}): {str(data2)[:200]}")
 
 
+# ----------------------------------------------------------------------------
+# Gitee 附件配额治理：只保留最新 N 个安装包
+# ----------------------------------------------------------------------------
+#: ★ Gitee Release 附件总量配额是**平台硬限 1 GB**，与仓库大小无关。
+#: 一个安装包 ≈ 70～90 MB，所以大约 11 个包就顶到上限。
+#: 【2026-12-08 事故】发布 2.4.6 时附件占用 971 MB / 1024 MB，上传被
+#:   `HTTP 400 验证失败：文件大小已超出仓库附件配额 1 GB`
+#: 拦下，整条发布链中止（version.json、官网页面、推送全都没执行）。
+#: 因此发布流程内建「只留最新 N 个」的自动清理：**每新增一个就挤掉最老的一个**，
+#: 稳态占用 ≈ N × 90 MB，不会再增长到撞墙。改这个数字前先想清楚：N 越大，
+#: 越接近 1 GB 上限（N=11 就是满配额）。
+GITEE_KEEP_INSTALLERS = 3
+
+
+def _version_sort_key(tag: str):
+    """把 tag 转成可比较的版本元组；无法解析时退化为 (0,)。
+
+    不用字符串排序：`v2.4.10` 会排到 `v2.4.9` 前面，是错的。
+    """
+    nums = re.findall(r"\d+", str(tag or ""))
+    return tuple(int(n) for n in nums) if nums else (0,)
+
+
+def gitee_list_releases(token: str) -> list[dict]:
+    """列出仓库全部 Release，按版本号升序（老 → 新）。
+
+    ⚠ 这里**只用 releases 列表接口**（1 次请求）。它返回的 `assets` 数组
+    **不含 size 字段**（2026-12-08 实测全是 None），据此统计体积会得出
+    「占用 0 MB」的错误结论；真实体积只在 `releases/{id}/attach_files` 里。
+    本模块的保留策略按「数量」而不是「体积」，正好绕开这个坑。
+    """
+    st, data = _gitee_req(
+        "GET", f"/repos/{GITEE_OWNER}/{GITEE_REPO}/releases?per_page=100&page=1", token)
+    if not isinstance(data, list):
+        raise GiteePublishError(
+            f"无法列出 Gitee Release (HTTP {st})：{str(data)[:200]}")
+    # Gitee 按创建时间倒序返回，统一改成「版本号升序 = 从老到新」
+    return sorted(data, key=lambda r: (_version_sort_key(r.get("tag_name")),
+                                       r.get("id") or 0))
+
+
+def gitee_prune_installers(token: str, keep: int = GITEE_KEEP_INSTALLERS,
+                           log=print, protect_id: int | None = None) -> None:
+    """只保留最新 `keep` 个安装包，删掉更老 Release 上的 exe 附件。
+
+    【为什么内建】Gitee 附件配额硬限 1 GB（见 `GITEE_KEEP_INSTALLERS`）。
+    规则：**每新增一个安装包，就删掉最老的一个**，稳态只留 keep 个。
+
+    只删 `.exe` 附件 —— Release 自带的源码 zip / tar.gz 不占这个配额，也不该动。
+
+    【失败策略】绝不抛异常。调用点通常在安装包**已上传成功之后**，清理失败
+    不该让整条发布链报错（否则用户以为发布失败，可能重复发同一个版本号）。
+    改为打印警告交人工兜底；下一轮发布还会再尝试一次。
+
+    `protect_id` 指定的 Release（当前正在发布的那个）永不删除 —— 否则重发同一
+    版本时可能把自己的包删掉。
+    """
+    if keep < 1:
+        keep = 1
+    try:
+        rels = gitee_list_releases(token)
+    except Exception as e:  # noqa: BLE001 —— 清理是增值动作，不能拖垮发布
+        log(f"  · ⚠️ [Gitee] 跳过旧安装包清理（无法列出 Release）：{str(e)[:160]}")
+        return
+
+    # ★ 计数口径必须是「**确实带 exe 的 Release**」，不能按 Release 总数算：
+    # 早期版本（v1.0.x / v1.1.x / v2.0.x）只传过源码，从来没传过安装包。
+    # 按总数算会把它们全当成「待清理」，白跑几十次请求，还会打出
+    # 「有 N 个旧 Release 待清理但一个都没删掉」这种误导性警告。
+    protected, victims = 0, []
+    for rel in reversed(rels):          # 新 → 老
+        rid, tag = rel.get("id"), rel.get("tag_name")
+        if not rid:
+            continue
+        if protect_id and rid == protect_id:
+            protected += 1              # 当前正在发布的 Release 占一个保护位
+            continue
+        st, atts = _gitee_req(
+            "GET", f"/repos/{GITEE_OWNER}/{GITEE_REPO}/releases/{rid}/attach_files", token)
+        if not isinstance(atts, list):
+            log(f"  · ⚠️ [Gitee] 读取 {tag} 附件失败 (HTTP {st})，跳过")
+            continue
+        exes = [a for a in atts
+                if isinstance(a, dict) and a.get("id")
+                and str(a.get("name") or "").lower().endswith(".exe")]
+        if not exes:
+            continue                    # 该版本没有安装包，不占配额，不用管
+        if protected < keep:
+            protected += 1
+            continue
+        victims.append((rel, exes))
+
+    if not victims:
+        log(f"  · [Gitee] 安装包未超过 {keep} 个，无需清理")
+        return
+
+    removed, freed = 0, 0
+    for rel, exes in victims:
+        rid, tag = rel.get("id"), rel.get("tag_name")
+        if not rid:
+            continue
+        for att in exes:
+            nm = str(att.get("name") or "")
+            size = int(att.get("size") or 0)
+            dst, dmsg = _gitee_req(
+                "DELETE",
+                f"/repos/{GITEE_OWNER}/{GITEE_REPO}/releases/{rid}/attach_files/{att['id']}",
+                token)
+            if dst in (200, 204):
+                removed += 1
+                freed += size
+                log(f"  · [Gitee] 清理旧安装包 {nm}（{size / 1048576:.1f} MB）")
+            else:
+                log(f"  · ⚠️ [Gitee] 删除 {nm} 失败 (HTTP {dst})：{str(dmsg)[:120]}")
+
+    if removed:
+        log(f"  · [Gitee] 已保留最新 {keep} 个安装包，清理 {removed} 个，"
+            f"释放 {freed / 1048576:.1f} MB")
+    else:
+        log(f"  · ⚠️ [Gitee] 有 {len(victims)} 个旧 Release 待清理，但一个附件都没删掉"
+            f"（下轮发布仍可能撞配额，请手动检查）")
+
+
 def gitee_push_version_json(token: str, payload: dict, log) -> None:
     """把 version.json 推到 kuai-release 的 master 分支（不存在则建，存在则更新）。
 
@@ -517,7 +640,24 @@ def gitee_publish(token: str, exe_path: Path, tag: str, version: str,
     rel = gitee_ensure_release(token, tag, f"KuAi视频助手 v{version}", notes)
     if not rel or not rel.get("id"):
         raise GiteePublishError("无法创建/获取 Release（仓库是否已设为「公开」？）")
-    return gitee_upload_asset(token, rel["id"], exe_path, log)
+    rid = rel["id"]
+
+    # 【2026-12-08 新增】附件配额是 1 GB 硬限，满了就 HTTP 400 整条发布中止。
+    # 撞配额时先按「保留 keep-1 个」腾空间，再重试一次上传；非配额错误直接抛出。
+    try:
+        url = gitee_upload_asset(token, rid, exe_path, log)
+    except GiteePublishError as up_err:
+        if "配额" not in str(up_err):
+            raise
+        log("  · ⚠️ [Gitee] 附件配额已满，先腾出空间再重试一次 …")
+        gitee_prune_installers(token, max(1, GITEE_KEEP_INSTALLERS - 1),
+                               log, protect_id=rid)
+        url = gitee_upload_asset(token, rid, exe_path, log)
+
+    # 上传成功后再收敛一次：此时新包已在列表里，正好挤掉最老的一个。
+    # 这就是「每新增一个安装包，就删掉一个老包」的落地位置。
+    gitee_prune_installers(token, GITEE_KEEP_INSTALLERS, log, protect_id=rid)
+    return url
 
 
 # ----------------------------------------------------------------------------
