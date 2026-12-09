@@ -795,7 +795,18 @@ def sync_page_download_links(website_dir: Path, version: str, log) -> int:
 # 本机 git 的 credential.helper=manager 会让 pull/push **静默失败**
 # ——退出码 128、stdout/stderr **全空**，日志里只留下一句空洞的「push 失败：」。
 # 2026-09-13 实测踩过：以为发布成功，实则远端一个字节没动。清空 helper + askpass 即恢复。
-_GIT_SAFE = ["-c", "credential.helper=", "-c", "core.askpass="]
+#
+# 【2026-12-09 补】`-c http.proxy=` / `-c https.proxy=` 两次清空代理配置。
+# 本机全局 `http.proxy` 长期指向 127.0.0.1:1080（早已失效的本地代理），
+# git 于是报 "Failed to connect to gitee.com:443 over proxy"，2026-12-09 发 2.4.7
+# 时官网推送就是这么被拦下的，只能退回 API 通道。官方仓库 GitHub/Gitee 国内可直连，
+# 显式清空代理比依赖用户机器配置可靠。
+_GIT_SAFE = [
+    "-c", "credential.helper=",
+    "-c", "core.askpass=",
+    "-c", "http.proxy=",
+    "-c", "https.proxy=",
+]
 
 
 def _git(website_dir: Path, args, timeout: int = 300, env: dict | None = None):
