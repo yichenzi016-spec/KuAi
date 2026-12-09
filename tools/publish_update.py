@@ -888,15 +888,23 @@ def git_commit_push(website_dir: Path, version: str, log,
         return False
 
     # 2) 与远端对齐。GitHub Action 机器人会并发提交 "chore: sync download count"，
-    #    不 rebase 会因 "fetch first" 被拒（2026-09-12 真实发生）。
-    #    加 --autostash 兜底：万一步骤 1 之后仍有未暂存改动，也不会再让 rebase 中止。
-    rc, out = _git(website_dir, _GIT_SAFE + ["pull", "--rebase", "--autostash", "--no-edit"],
+    #    不拉取会因 "fetch first" 被拒（2026-09-12 真实发生）。
+    #    加 --autostash 兜底：万一步骤 1 之后仍有未暂存改动，也不会让拉取中止。
+    #
+    #    【2026-12-09 改】`--rebase` → `--no-rebase`。
+    #    本地分支历史里已经存在合并提交（本地提交 + 直推 github.com 失败后经 API
+    #    通道产生的「同内容异哈希」提交合并过），此时 rebase 会走 fork-point 语义，
+    #    把**早已合入上游的旧提交**重新往上游重放 —— 2.4.8 发布时实测报
+    #    "Could not apply 608726d... 发布 v2.4.6：更新 version.json" 并中止。
+    #    远端对我们而言只有机器人写的 downloads.json，用 merge 对齐语义等价、
+    #    且不会重写历史，不会再撞这种冲突。
+    rc, out = _git(website_dir, _GIT_SAFE + ["pull", "--no-rebase", "--autostash", "--no-edit"],
                    env=env)
     if rc != 0:
-        log(f"  · ⚠️ git pull --rebase 失败：{out[-300:]}" if out
-            else f"  · ⚠️ git pull --rebase 失败（退出码 {rc}，无任何输出）")
-        # rebase 半途失败会留下 .git/rebase-merge，后续所有 git 操作都会报错，
-        # 必须显式 abort 复位，否则仓库脏住。
+        log(f"  · ⚠️ git pull 失败：{out[-300:]}" if out
+            else f"  · ⚠️ git pull 失败（退出码 {rc}，无任何输出）")
+        # 拉取半途失败同样可能留下中间状态，显式复位，否则仓库脏住后续全报错。
+        _git(website_dir, ["merge", "--abort"], env=env)
         _git(website_dir, ["rebase", "--abort"], env=env)
 
     # 3) 推送
