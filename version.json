@@ -1,10 +1,8 @@
 {
-  "version": "2.4.7",
-  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.4.7/VideoPromptAssistant-Setup-2.4.7.exe",
-  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.4.7/VideoPromptAssistant-Setup-2.4.7.exe",
-  "notes": "V2.4.7 更新说明\n\n· 重要\n  - 开启免费公测：全部功能免费开放，新用户自动分配专属用户编号，无需申请试用\n\n· 优化\n  - 灵感收集：新导入的内容会自动开始识别，即使列表中存在被跳过的文件\n  - 灵感收集：网络波动导致的识别失败会自动重试，并在界面上给出提示\n  - 灵感收集：超大图片上传前自动压缩，减少识别失败和长时间无响应\n  - 配音：修复长时间生成时进度停滞、需要重新点击的问题\n  - 配音：修复开启系统代理后无法连接本地配音引擎的问题\n\n· 修复\n  - 修复窗口缩小或系统缩放比例较大时，部分页面文字重叠、内容显示不全的问题",
+  "version": "2.4.8",
+  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.4.8/VideoPromptAssistant-Setup-2.4.8.exe",
+  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.4.8/VideoPromptAssistant-Setup-2.4.8.exe",
+  "notes": "V2.4.8 更新说明\n\n· 新增\n  - 左下角「KuAi ▾」新增「模型与组件安装」：FFmpeg 音视频组件、AI 视觉与识字引擎、AI 克隆配音大模型集中在一处管理，显示已装与未装状态，支持一键安装和网盘下载\n  - 拖入需要 FFmpeg 的音视频素材时，若尚未安装会直接弹窗提示，点一下即可自动装好并立刻可用\n  - 文件转换器支持直接拖入整个文件夹，自动收集其中的文件批量转换\n\n· 优化\n  - 转换窗口的进度只跟踪当前任务，同时转换多个文件时不再来回跳动\n  - 转换完成后自动打开目录对每个任务都会生效，不再只对第一个生效\n  - 快搜的目录监视在长时间运行后会自动恢复，不再漏掉后续新增或改动的文件\n  - 使用配音引擎时自动释放识图占用的显存，后台自动对账间隔也调长了，空闲时更省资源\n  - 配音页上下两栏改为严格等分对齐，文字不再被挤压\n  - 顶栏去掉会被截断的临时提示，界面更清爽\n\n· 修复\n  - 修复部分音视频因编码不规整或奇数尺寸导致转换失败的问题，现在会自动按兼容方式重试\n  - 修复个别视频转换过程中长时间卡住不结束的问题\n  - 修复安装版下找不到 FFmpeg 与部分图标资源的问题\n  - 转换失败时的提示更明确，无字幕、无声音等素材会直接说明原因",
   "mandatory": false,
-  "sha256": "A6DD8304126FE2619751571F5A118F5E32778EA83F836016CD959FA3C97B1745",
-  "size": 94065934,
   "min_supported": "1.0.1"
 }
