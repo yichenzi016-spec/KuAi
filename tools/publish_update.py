@@ -862,7 +862,7 @@ def git_commit_push(website_dir: Path, version: str, log,
 
     令牌与代理通过环境变量注入（见 _git_config_env），不出现在命令行。
     """
-    log("  · git add / commit / pull --rebase / push …")
+    log("  · git add / commit / pull (merge) / push …")
     env = _git_config_env(token)
 
     # 1) 先提交本地改动，再 rebase 远端。
