@@ -15,5 +15,4 @@ body{background:#0e0e1b;color:#f6f5fc}.container{width:min(1500px,calc(100% - 96
 .download-count-label{font-size:11px;color:#b8b1ca}
 .download-count-number{display:flex;align-items:baseline;gap:5px;color:#d2c9e8;font-size:11px}
 .download-count-number strong{color:#f5f1ff;font-size:18px;font-weight:650;line-height:1;letter-spacing:.2px;font-variant-numeric:tabular-nums}
-.download-count-hint{padding-left:13px;border-left:1px solid #ffffff20;color:#9690a9;font-size:10px;line-height:1.65}
-@media(max-width:560px){.download-count{margin-top:17px}.download-count-hint{font-size:10px}}
+@media(max-width:560px){.download-count{margin-top:17px}}
