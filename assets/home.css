@@ -5,3 +5,15 @@ body{background:#0e0e1b;color:#f6f5fc}.container{width:min(1500px,calc(100% - 96
 @media(max-width:560px){.nav{height:auto;min-height:72px;flex-wrap:wrap;gap:12px;padding:12px 0}.nav nav{display:flex;order:3;width:100%;justify-content:space-between;gap:10px}.nav nav a:nth-child(2),.nav nav a:nth-child(3){display:inline}.nav nav a{font-size:13px}.nav-button{font-size:12px}.nav nav a.current:after{bottom:-8px}}
 .feature-grid{align-items:stretch}.feature{display:flex;flex-direction:column}.feature .tags{margin-top:auto;padding-top:18px}.hero-visual .window-content{min-height:400px}.hero-visual .art{height:110px}.hero-visual .mock-main{padding:32px 30px}.hero-visual .window aside{padding-top:28px}@media(max-width:560px){.hero-visual .window-content{min-height:320px}.hero-visual .mock-main{padding:15px 10px}.hero-visual .art{height:58px}}
 .actions .button.primary,.download-section .button.primary{position:relative;z-index:2;pointer-events:auto;cursor:pointer;touch-action:manipulation}
+
+/* 首页下载数据：沿用主视觉的紫色和轻盈边框。 */
+.download-count[hidden]{display:none}
+.download-count{display:inline-flex;align-items:center;gap:12px;margin-top:20px;padding:11px 15px 11px 11px;border:1px solid #5a4b8666;border-radius:12px;background:linear-gradient(120deg,#241d3d99,#171628b3);box-shadow:0 10px 28px #0002}
+.download-count-icon{display:grid;place-items:center;width:35px;height:35px;flex:none;border-radius:9px;background:#8b5cff21;color:#c5b6ff}
+.download-count-icon svg{width:19px;height:19px}
+.download-count-copy{display:flex;flex-direction:column;gap:3px}
+.download-count-label{font-size:11px;color:#b8b1ca}
+.download-count-number{display:flex;align-items:baseline;gap:5px;color:#d2c9e8;font-size:11px}
+.download-count-number strong{color:#f5f1ff;font-size:18px;font-weight:650;line-height:1;letter-spacing:.2px;font-variant-numeric:tabular-nums}
+.download-count-hint{padding-left:13px;border-left:1px solid #ffffff20;color:#9690a9;font-size:10px;line-height:1.65}
+@media(max-width:560px){.download-count{margin-top:17px}.download-count-hint{font-size:10px}}
