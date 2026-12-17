@@ -1,10 +1,10 @@
 {
-  "version": "2.6.2",
-  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.6.2/VideoPromptAssistant-Setup-2.6.2.exe",
-  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.6.2/VideoPromptAssistant-Setup-2.6.2.exe",
-  "notes": "V2.6.2 更新说明\n\n· 修复与优化\n  - 取消退出确认弹窗，退出软件时自动保存并直接退出\n  - 修复浅色主题启动瞬间面板由黑转白的闪动问题，启动即呈现浅色界面\n  - 修复资源管理器视频预览暂停后声音不停及多视频串音的问题\n  - 优化了一些已知的 bug",
+  "version": "2.6.3",
+  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.6.3/VideoPromptAssistant-Setup-2.6.3.exe",
+  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.6.3/VideoPromptAssistant-Setup-2.6.3.exe",
+  "notes": "V2.6.3 更新说明\n\n· 修复与优化\n  - 彻底修复浅色主题启动瞬间部分卡片与下拉框先黑后白的闪动问题\n  - 修复部分电脑极速资源管理器视频无缩略图的问题，并支持安装 ffmpeg 后即时生效\n  - 缩略图缓存默认存放在软件安装目录，并新增 500MB 自动限额清理，避免占用 C 盘空间\n  - 修复浅色模式下预览区「旋转」「反转」悬浮按钮显示不清晰的问题\n  - 优化了一些已知的 bug",
   "mandatory": false,
-  "sha256": "DC9E08B1D1F23E7724975B7B00C7AE1A890DE5667FD451566D6272DA0D6FD772",
-  "size": 70709112,
+  "sha256": "3D0AE57729081FDFFEB59101555A0FA03B9791CA34BF686F5A277DF329DE26BD",
+  "size": 70718178,
   "min_supported": "1.0.1"
 }
