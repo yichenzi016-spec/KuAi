@@ -1,10 +1,10 @@
 {
-  "version": "2.6.0",
-  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.6.0/VideoPromptAssistant-Setup-2.6.0.exe",
-  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.6.0/VideoPromptAssistant-Setup-2.6.0.exe",
-  "notes": "V2.6.0 更新说明\n\n· 新增\n  - 全新双模式光感毛玻璃主题：深色与浅色模式全面焕新，窗口、卡片与侧栏统一为通透的磨砂玻璃质感\n  - 全新极速资源管理器：多标签页、双栏分屏与独立窗口，支持「此电脑」、网络位置、颜色标签与全局快捷键呼出\n  - 资源管理器支持全格式缩略图、实时预览、暂存架、双栏文件对比与颜色标签筛选，挑片和整理素材更快\n  - 实用小工具新增磁盘空间分析与重复素材清理，快速找出大文件与重复的照片、视频\n\n· 优化\n  - 界面配色与字体排版更清晰，深色模式文字更锐利、浅色模式更通透\n  - 文件搜索后台索引更安静，空闲时对电脑资源的占用明显降低\n  - 弹窗与工具窗口居中更准确，多显示器下使用更顺手\n\n· 修复\n  - 优化了一些已知的 bug",
+  "version": "2.6.1",
+  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.6.1/VideoPromptAssistant-Setup-2.6.1.exe",
+  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.6.1/VideoPromptAssistant-Setup-2.6.1.exe",
+  "notes": "V2.6.1 更新说明\n\n· 修复与优化\n  - 修复开启极速资源管理器接管后，双击桌面文件夹提示找不到应用程序的问题（升级启动后自动修复）\n  - 优化快捷格式转换圆环界面的响应速度与流畅度，中端/旧配置电脑拖放转换不再卡顿\n  - 优化了一些已知的 bug",
   "mandatory": false,
-  "sha256": "30D8F6259738D06118A4ED9F94E9C2C821DDCEE907B85595A1FE687AB3B4F534",
-  "size": 70676579,
+  "sha256": "4A21D53CFF23583A5E930FC3D8CD3057A6B90F49B5EACD5F33C733854574C8FB",
+  "size": 70705458,
   "min_supported": "1.0.1"
 }
