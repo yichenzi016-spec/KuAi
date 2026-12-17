@@ -1,10 +1,10 @@
 {
-  "version": "2.6.6",
-  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.6.6/VideoPromptAssistant-Setup-2.6.6.exe",
-  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.6.6/VideoPromptAssistant-Setup-2.6.6.exe",
-  "notes": "V2.6.6 重点更新说明\n\n· 核心体验升级\n  - 极速资源管理器新增文件复制、剪切移动、拖入与删除的实时进度条与一键取消\n  - 图片识别等 AI 模型默认存放到软件安装盘（卸载重装可自动读取），并新增「修改位置」自定义迁移按钮\n  - 快搜新增 CPU 空闲退让（剪辑/导出高负载时自动暂停索引），网络盘不再挂实时监控改为每 7 天更新\n  - 退出软件后自动解除系统文件夹接管，所有功能仅在软件运行期间生效\n· 修复\n  - 修复向 NAS 网络盘复制粘贴失败、暂存架切目录空白、常用位置添加无反应及右键属性卡死闪退等问题，并优化了一些已知的 bug",
+  "version": "2.6.7",
+  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.6.7/VideoPromptAssistant-Setup-2.6.7.exe",
+  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.6.7/VideoPromptAssistant-Setup-2.6.7.exe",
+  "notes": "V2.6.7 更新说明\n\n· 核心体验升级\n  - 极速资源管理器复制/移动/删除进度升级为独立居中窗口，支持自由拖动、最小化到任务栏并显示实时速率与剩余时间\n  - 彻底修复向 NAS 网络盘复制大文件失败及 99% 核验耗时过长的问题，大文件复制完成后秒速落盘\n  - 优化 AI 视觉索引视频抽帧策略，大幅降低内存占用（直降约 85%）并减少 CPU 负载，不降建库速度\n  - 精简快搜设置界面，默认全自动极速索引，并优化了一些已知的 bug",
   "mandatory": false,
-  "sha256": "D9293DF3305BD8DF8AD7FBAD83C7E3C51AB7B447CEC8310436D5B92FF2542F1F",
-  "size": 70848049,
+  "sha256": "F6C74B97F6053F8FF307191019B48B28493D7D90841446777CD98BAB31457BA5",
+  "size": 70844528,
   "min_supported": "1.0.1"
 }
