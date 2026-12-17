@@ -1,10 +1,10 @@
 {
-  "version": "2.6.4",
-  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.6.4/VideoPromptAssistant-Setup-2.6.4.exe",
-  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.6.4/VideoPromptAssistant-Setup-2.6.4.exe",
-  "notes": "V2.6.4 紧急修复说明\n\n· 修复\n  - 紧急修复 2.6.3 打开极速资源管理器触发缩略图线程锁死导致界面卡死无响应的问题\n  - 包含 2.6.3 全部优化（浅色启动零黑闪、视频缩略图增强、安装目录 500MB 自动清理缓存与预览按钮清晰化）",
+  "version": "2.6.5",
+  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.6.5/VideoPromptAssistant-Setup-2.6.5.exe",
+  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.6.5/VideoPromptAssistant-Setup-2.6.5.exe",
+  "notes": "V2.6.5 更新说明\n\n· 修复与优化\n  - 卸载软件时自动还原系统文件夹接管设置，避免卸载后桌面文件夹与「此电脑」无法打开\n  - 新增干净电脑视频缩略图按需静默补充解码引擎能力，首次打开视频目录即可自动补全预览图\n  - 修复磁盘空间分析打包版加速引擎路径识别，并优化了一些已知的 bug",
   "mandatory": false,
-  "sha256": "E2D94353370C14C0BD2BA5B6A6DFEA1A778145C1496360D33BCC262ED5386F3A",
-  "size": 70728093,
+  "sha256": "A608A1DA9DC44A144CBED984E78BCAEFAB426309517126867A96217E386C7C6E",
+  "size": 70758126,
   "min_supported": "1.0.1"
 }
