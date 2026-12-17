@@ -1,10 +1,10 @@
 {
-  "version": "2.6.1",
-  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.6.1/VideoPromptAssistant-Setup-2.6.1.exe",
-  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.6.1/VideoPromptAssistant-Setup-2.6.1.exe",
-  "notes": "V2.6.1 更新说明\n\n· 修复与优化\n  - 修复开启极速资源管理器接管后，双击桌面文件夹提示找不到应用程序的问题（升级启动后自动修复）\n  - 优化快捷格式转换圆环界面的响应速度与流畅度，中端/旧配置电脑拖放转换不再卡顿\n  - 优化了一些已知的 bug",
+  "version": "2.6.2",
+  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.6.2/VideoPromptAssistant-Setup-2.6.2.exe",
+  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.6.2/VideoPromptAssistant-Setup-2.6.2.exe",
+  "notes": "V2.6.2 更新说明\n\n· 修复与优化\n  - 取消退出确认弹窗，退出软件时自动保存并直接退出\n  - 修复浅色主题启动瞬间面板由黑转白的闪动问题，启动即呈现浅色界面\n  - 修复资源管理器视频预览暂停后声音不停及多视频串音的问题\n  - 优化了一些已知的 bug",
   "mandatory": false,
-  "sha256": "4A21D53CFF23583A5E930FC3D8CD3057A6B90F49B5EACD5F33C733854574C8FB",
-  "size": 70705458,
+  "sha256": "DC9E08B1D1F23E7724975B7B00C7AE1A890DE5667FD451566D6272DA0D6FD772",
+  "size": 70709112,
   "min_supported": "1.0.1"
 }
