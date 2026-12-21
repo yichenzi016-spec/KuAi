@@ -1,10 +1,10 @@
 {
-  "version": "2.7.1",
-  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.7.1/VideoPromptAssistant-Setup-2.7.1.exe",
-  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.7.1/VideoPromptAssistant-Setup-2.7.1.exe",
-  "notes": "V2.7.1 稳定性与体验优化\n\n· 极速资源管理器稳定性与交互升级\n  - 彻底修复浏览和点击文件夹偶发转圈卡死、闪退及双击进目录不灵敏的问题\n  - 修复列表与网格鼠标框选偏移、右键复制/属性后页面跳动及文件复制进度窗口视觉细节\n  - 优化文件夹星标尺寸与名称悬停提示位置，并优化了一些已知的 bug",
+  "version": "2.7.2",
+  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.7.2/VideoPromptAssistant-Setup-2.7.2.exe",
+  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.7.2/VideoPromptAssistant-Setup-2.7.2.exe",
+  "notes": "V2.7.2 稳定性与交互体验优化\n\n· 核心稳定性修复\n  - 彻底修复资源管理器右键弹出系统菜单时偶发界面长时间卡死无响应的问题\n· 智能交互与界面优化\n  - 任务栏快捷搜索框新增全屏智能避让：全屏播放视频/演示时自动隐藏，退出或呼出任务栏即时恢复，多显示器互不干扰\n  - 侧边栏折叠按钮移至顶栏左侧并升级矢量图标，全网采集说明归位至灵感收集页，并优化了一些已知的 bug",
   "mandatory": false,
-  "sha256": "E813F9C7833A586729648C22E7757B1232D2D8E80CEDCF2DADAE8A7755FE8852",
-  "size": 71630700,
+  "sha256": "853C2FBA0A8AEA56B3980DF864C9B023499295CD698DB1725F0A0A24ECD9E695",
+  "size": 71631479,
   "min_supported": "1.0.1"
 }
