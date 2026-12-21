@@ -1,10 +1,10 @@
 {
-  "version": "2.7.0",
-  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.7.0/VideoPromptAssistant-Setup-2.7.0.exe",
-  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.7.0/VideoPromptAssistant-Setup-2.7.0.exe",
-  "notes": "V2.7.0 重点更新说明\n\n· 全新界面与交互升级\n  - 全面焕新深浅双主题视觉设计语言、精致圆角与自然微动效，全软件弹窗与独立工具窗口统一为无边框圆角风格，支持自由拖动与缩放\n  - 导航菜单与页面结构焕新：提示词管理与提示词生成合并、智能分镜与视频提示词合并，新增独立「Skill 技能库」面板\n· Skill 技能库与分组管理\n  - 全新 Skill 技能库：支持 AI 一键生成与智能解读、在线精选技能广场一键导入、各生成模块按需选用对应技能\n  - 新增鼠标圈选多选、右键快捷管理、文件夹样式编组卡片、选中拖拽归组以及点击耳标一键标记分组颜色（提示词管理分组同步升级）\n· 实用功能增强\n  - 极速资源管理器新增选中实时统计：单击文件显示大小与生成日期，单击文件夹自动统计文件数量、总大小与生成日期\n  - 提示词生成视频总时长扩展支持至 60 秒，并优化了一些已知的 bug",
+  "version": "2.7.1",
+  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.7.1/VideoPromptAssistant-Setup-2.7.1.exe",
+  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.7.1/VideoPromptAssistant-Setup-2.7.1.exe",
+  "notes": "V2.7.1 稳定性与体验优化\n\n· 极速资源管理器稳定性与交互升级\n  - 彻底修复浏览和点击文件夹偶发转圈卡死、闪退及双击进目录不灵敏的问题\n  - 修复列表与网格鼠标框选偏移、右键复制/属性后页面跳动及文件复制进度窗口视觉细节\n  - 优化文件夹星标尺寸与名称悬停提示位置，并优化了一些已知的 bug",
   "mandatory": false,
-  "sha256": "763DF7869F0C44B37F8D300FEFD80C2515687DDF9AA1CB342B42B18495A4EE02",
-  "size": 71613675,
+  "sha256": "E813F9C7833A586729648C22E7757B1232D2D8E80CEDCF2DADAE8A7755FE8852",
+  "size": 71630700,
   "min_supported": "1.0.1"
 }
