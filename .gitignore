@@ -11,3 +11,6 @@ Thumbs.db
 *~
 
 # 注意：version.json / downloads.json / index.html 等是网站内容，不要忽略
+
+# 设计参考稿：只作本地对照，1.8MB 且不属于站点资源，不要推到公开仓库
+assets/design-reference.png
