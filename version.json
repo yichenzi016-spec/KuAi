@@ -1,10 +1,10 @@
 {
-  "version": "2.7.3",
-  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.7.3/VideoPromptAssistant-Setup-2.7.3.exe",
-  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.7.3/VideoPromptAssistant-Setup-2.7.3.exe",
-  "notes": "V2.7.3 资源管理器双栏对比与稳定性升级\n\n· 极速资源管理器双栏与媒体对比升级\n  - 新增图片/视频实时对比（支持上下分屏与拉线对比、双视频同步播放与独立静音、自由点选 A/B 槽位替换），无论单栏双选还是双栏分屏均可直接使用\n  - 双栏分屏全面打通：中间栏支持独立视图/排序、鼠标拉框圈选、原生系统右键菜单、快捷键联动、双向拖拽互拷，以及左侧快捷路径与颜色标签跟随当前激活栏\n· 核心稳定性与体验优化\n  - 彻底修复存在离线网络映射盘时启动卡顿及磁盘空间清理卡白无响应的问题\n  - 快搜功能与任务栏快捷搜索框改为默认关闭（按需手动开启），消除复制/粘贴/删除列表跳动刷新，并优化了一些已知的 bug",
+  "version": "2.7.4",
+  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.7.4/VideoPromptAssistant-Setup-2.7.4.exe",
+  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.7.4/VideoPromptAssistant-Setup-2.7.4.exe",
+  "notes": "V2.7.4 极速资源管理器与截图体验升级\n\n· 极速资源管理器体验升级\n  - 支持直接拖拽文件剪切至同目录文件夹、跨目录或双栏分屏目录，文件整理更顺手\n  - 中图/大图缩略图升级为按原图/视频真实比例完整显示，不再裁切画面\n  - 彻底修复多选批量删除时偶发软件及系统任务栏卡死无响应的问题，并修复开启接管后打开桌面/此电脑未用 KuAi 接管的问题\n· 截图与长截图增强\n  - 重构滚动截长图拼接引擎：复杂界面与带固定顶/底栏页面均可完整无缝拼接，不漏图、无重影\n  - 修复截图标注打字时偶发闪退消失的问题，新增红叉/绿勾快捷标记，并优化了一些已知的 bug",
   "mandatory": false,
-  "sha256": "DC2BDB88BE574481F333002E679A242CEC7F707C2973FFFE3AC5E38F23C19251",
-  "size": 71700406,
+  "sha256": "8B793535BFE9917F59AC29EE2F9D66A883913BED9D9FC2A43CAAED3E3029560F",
+  "size": 76420691,
   "min_supported": "1.0.1"
 }
