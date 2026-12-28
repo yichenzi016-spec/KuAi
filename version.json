@@ -1,10 +1,10 @@
 {
-  "version": "2.7.4",
-  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.7.4/VideoPromptAssistant-Setup-2.7.4.exe",
-  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.7.4/VideoPromptAssistant-Setup-2.7.4.exe",
-  "notes": "V2.7.4 极速资源管理器与截图体验升级\n\n· 极速资源管理器体验升级\n  - 支持直接拖拽文件剪切至同目录文件夹、跨目录或双栏分屏目录，文件整理更顺手\n  - 中图/大图缩略图升级为按原图/视频真实比例完整显示，不再裁切画面\n  - 彻底修复多选批量删除时偶发软件及系统任务栏卡死无响应的问题，并修复开启接管后打开桌面/此电脑未用 KuAi 接管的问题\n· 截图与长截图增强\n  - 重构滚动截长图拼接引擎：复杂界面与带固定顶/底栏页面均可完整无缝拼接，不漏图、无重影\n  - 修复截图标注打字时偶发闪退消失的问题，新增红叉/绿勾快捷标记，并优化了一些已知的 bug",
+  "version": "2.7.5",
+  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.7.5/VideoPromptAssistant-Setup-2.7.5.exe",
+  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.7.5/VideoPromptAssistant-Setup-2.7.5.exe",
+  "notes": "V2.7.5 任务栏快捷入口与全工具体验升级\n\n· 极速资源管理器与任务栏快捷入口\n  - 新增任务栏文件夹快捷入口：开启资源管理器后自动停靠任务栏，大号清晰图标一键直达、智能避让搜索框，支持右键隐藏\n  - 优化资源管理器缩略图加载与目录浏览流畅度\n· 截图画笔与实用工具体验升级\n  - 修复截图画笔连续书写多笔（如写数字、汉字）时误触拖动上一笔的问题\n  - 修复进入声音/配音页面偶发界面卡顿的问题，优化工具面板（格式转换、空格预览、路径助手、批量重命名等）稳定性与内存占用，并优化了一些已知的 bug",
   "mandatory": false,
-  "sha256": "8B793535BFE9917F59AC29EE2F9D66A883913BED9D9FC2A43CAAED3E3029560F",
-  "size": 76420691,
+  "sha256": "AA7865332E1C537803530B45A73988465C62949D19377EEDB1A435EC4FB57E78",
+  "size": 76498900,
   "min_supported": "1.0.1"
 }
