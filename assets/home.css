@@ -16,3 +16,48 @@ body{background:#0e0e1b;color:#f6f5fc}.container{width:min(1500px,calc(100% - 96
 .download-count-number{display:flex;align-items:baseline;gap:5px;color:#d2c9e8;font-size:11px}
 .download-count-number strong{color:#f5f1ff;font-size:18px;font-weight:650;line-height:1;letter-spacing:.2px;font-variant-numeric:tabular-nums}
 @media(max-width:560px){.download-count{margin-top:17px}}
+
+/* 首页单屏聚焦构图 + 柔和动态光晕背景 */
+body.home-compact{position:relative;min-height:100vh;display:flex;flex-direction:column;background:#0b0b16;overflow-x:hidden}
+body.home-compact .top,body.home-compact main,body.home-compact .footer{position:relative;z-index:1}
+body.home-compact .top{background:rgba(15,14,28,.62);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid rgba(164,148,255,.1)}
+body.home-compact main{flex:1;display:flex;align-items:center}
+body.home-compact .hero{width:min(1500px,calc(100% - 96px));min-height:min(680px,calc(100vh - 168px));padding:34px 0 42px}
+body.home-compact .hero:before{border-bottom:2.5px solid rgba(139,92,255,.72);box-shadow:0 24px 68px rgba(124,77,255,.42);animation:arcPulse 9s ease-in-out infinite}
+body.home-compact .window{background:rgba(20,20,33,.84);border:1px solid rgba(154,142,224,.28);box-shadow:0 28px 96px rgba(3,4,14,.72),0 0 0 1px rgba(255,255,255,.03) inset;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);animation:windowFloat 11s ease-in-out infinite}
+body.home-compact .window aside{gap:14px}
+body.home-compact .footer{width:min(1500px,calc(100% - 96px));border-top:1px solid rgba(255,255,255,.07);padding:26px 0 32px}
+
+.ambient-bg{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.ambient-bg .glow{position:absolute;border-radius:50%;filter:blur(115px);will-change:transform,opacity}
+.ambient-bg .glow-a{width:54vw;height:54vw;max-width:760px;max-height:760px;left:-12%;top:-18%;background:radial-gradient(circle,rgba(124,77,255,.36) 0%,rgba(96,52,219,.14) 48%,transparent 72%);animation:auroraDriftA 18s ease-in-out infinite alternate}
+.ambient-bg .glow-b{width:48vw;height:48vw;max-width:700px;max-height:700px;right:-10%;top:6%;background:radial-gradient(circle,rgba(59,130,246,.28) 0%,rgba(99,102,241,.14) 46%,transparent 72%);animation:auroraDriftB 22s ease-in-out infinite alternate}
+.ambient-bg .glow-c{width:44vw;height:44vw;max-width:620px;max-height:620px;left:28%;bottom:-24%;background:radial-gradient(circle,rgba(168,85,247,.26) 0%,rgba(56,189,248,.12) 50%,transparent 74%);animation:auroraDriftC 25s ease-in-out infinite alternate}
+.ambient-bg .glow-grid{position:absolute;inset:0;background-image:radial-gradient(rgba(216,208,255,.11) 1px,transparent 1px);background-size:34px 34px;mask-image:radial-gradient(ellipse 76% 68% at 52% 46%,#000 18%,transparent 80%);-webkit-mask-image:radial-gradient(ellipse 76% 68% at 52% 46%,#000 18%,transparent 80%);opacity:.34}
+
+@keyframes auroraDriftA{
+  0%{transform:translate3d(0,0,0) scale(1);opacity:.78}
+  50%{transform:translate3d(7%,6%,0) scale(1.08);opacity:.96}
+  100%{transform:translate3d(2%,11%,0) scale(.96);opacity:.82}
+}
+@keyframes auroraDriftB{
+  0%{transform:translate3d(0,0,0) scale(1);opacity:.72}
+  50%{transform:translate3d(-6%,8%,0) scale(1.1);opacity:.92}
+  100%{transform:translate3d(-3%,-5%,0) scale(.97);opacity:.76}
+}
+@keyframes auroraDriftC{
+  0%{transform:translate3d(0,0,0) scale(1);opacity:.68}
+  50%{transform:translate3d(6%,-7%,0) scale(1.09);opacity:.9}
+  100%{transform:translate3d(-5%,-3%,0) scale(.96);opacity:.74}
+}
+@keyframes arcPulse{
+  0%,100%{opacity:.78;filter:brightness(1)}
+  50%{opacity:1;filter:brightness(1.18)}
+}
+@keyframes windowFloat{
+  0%,100%{transform:translate3d(0,0,0)}
+  50%{transform:translate3d(0,-5px,0)}
+}
+@media(max-width:900px){body.home-compact .hero{width:min(100% - 40px,700px);min-height:auto;padding:42px 0 48px}body.home-compact .footer{width:min(100% - 40px,700px)}}
+@media(max-width:560px){body.home-compact .hero,body.home-compact .footer{width:calc(100% - 32px)}}
+@media(prefers-reduced-motion:reduce){.ambient-bg .glow,body.home-compact .hero:before,body.home-compact .window{animation:none}}
