@@ -1,10 +1,10 @@
 {
-  "version": "2.8.1",
-  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.8.1/VideoPromptAssistant-Setup-2.8.1.exe",
-  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.8.1/VideoPromptAssistant-Setup-2.8.1.exe",
-  "notes": "V2.8.1 视频配乐 API 识别修复\n\n· 修复\n  - 修复全新安装用户配置 API 后，视频配乐「AI 识别画面」仍提示未配置 API 导致开关无法打开的问题\n  - 保障音乐工作台智能写词与画面识别自动读取当前界面已保存的 API 配置",
+  "version": "2.8.2",
+  "url": "https://gitee.com/kuai061102/kuai-release/releases/download/v2.8.2/VideoPromptAssistant-Setup-2.8.2.exe",
+  "url_mirror": "https://github.com/yichenzi016-spec/KuAi/releases/download/v2.8.2/VideoPromptAssistant-Setup-2.8.2.exe",
+  "notes": "V2.8.2 全新创作首页上线\n\n· 全新创作首页\n  - 新增沉浸式创作首页，内置浅色「湖光橙帆」与深色「月夜灯塔」艺术封面，支持云端主题静默更新与自定义封面\n  - 新增智能封面联动：自动展示最近视频配乐、分镜或音乐作品封面，一键继续创作\n  - 新增「已有视频 / 有一段文稿 / 只有想法」三大快速入口，直接携带素材或文案进入对应工作台\n  - 新增最近使用历史与全局快捷搜索（Ctrl+K），聚焦音乐工作台、分镜与视频及画面提示词等可保存创作项目\n· 体验优化\n  - 左侧常用工作台顺序调整，将「音乐工作台」置顶方便直达\n  - 首页「制作旁白」入口直达音乐工作台声音设计面板，优化黑白模式封面裁切一致性",
   "mandatory": false,
-  "sha256": "55809FA3C3A5526AD822976E0E64E039EC6F026D35A0F962439D0A3C7E7A0445",
-  "size": 88972793,
+  "sha256": "EC8014BE26D71A5DF8CD8DE0D3D4B511455CE2FD49194107BB86AA81EA0C5FD2",
+  "size": 92107996,
   "min_supported": "1.0.1"
 }
